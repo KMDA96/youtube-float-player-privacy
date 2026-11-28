@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy — YouTube Float Player</title>
+  <style>
+    body { font-family: "Segoe UI", Tahoma, Arial, sans-serif; line-height: 1.7; color: #222; max-width: 760px; margin: 0 auto; padding: 32px 20px; }
+    h1 { font-size: 24px; } h2 { font-size: 18px; margin-top: 28px; }
+    .updated { color: #666; font-size: 13px; }
+    code { background: #f2f2f2; padding: 1px 5px; border-radius: 4px; }
+  </style>
+</head>
+<body>
+  <h1>Privacy Policy — YouTube Float Player</h1>
+  <p class="updated">Last updated: 2026-11-21</p>
+
+  <h2>Overview</h2>
+  <p>YouTube Float Player ("the extension") shows YouTube videos in a floating window and lets you save
+  links and videos to a "Pocket" list. This policy explains what information the extension handles.</p>
+
+  <h2>Data collection</h2>
+  <p><strong>The extension does not collect, transmit, sell, or share any personal data.</strong>
+  It has no analytics, no advertising, no tracking, and no third-party servers.</p>
+
+  <h2>Where your data is stored</h2>
+  <ul>
+    <li><strong>Settings</strong> (preview size, delay, number of windows, Pocket toggle) are stored in
+      <code>chrome.storage.sync</code> (or <code>browser.storage.sync</code>) so they can sync between your
+      browsers if your browser offers syncing.</li>
+    <li><strong>History and Pocket items</strong> (video titles, URLs, thumbnails, timestamps) are stored in
+      <code>chrome.storage.local</code> (or <code>browser.storage.local</code>) on this device only.</li>
+  </ul>
+  <p>You can clear both at any time by removing the extension or by using the in-extension controls
+  ("Clear all" in the Pocket and in the history list).</p>
+
+  <h2>What the extension accesses</h2>
+  <ul>
+    <li><strong>youtube.com pages</strong>: the extension injects its floating-window interface so you can
+      preview videos without leaving the page.</li>
+    <li><strong>Network requests</strong>: the extension modifies the <code>Referer</code> request header for
+      YouTube's embedded player (<code>youtube.com/embed/...</code>). YouTube rejects embedded playback when
+      the embedding page is youtube.com itself (error 152-4); setting a valid, non-YouTube
+      <code>Referer</code> (the local address <code>http://localhost/</code>) lets the video play. This is
+      performed by the browser on your device, no external domain is contacted, and no request content is
+      read, stored, or forwarded.</li>
+  </ul>
+
+  <h2>Third parties</h2>
+  <p>The extension does not use any third-party service. Video playback is provided by YouTube's official
+  embedded player. Your use of YouTube remains subject to the YouTube Terms of Service and Google Privacy
+  Policy.</p>
+
+  <h2>Children</h2>
+  <p>The extension does not knowingly collect data from anyone, including children.</p>
+
+  <h2>Changes</h2>
+  <p>If this policy changes, the updated version will be published with a new extension version.</p>
+
+  <h2>Contact</h2>
+  <p>For privacy questions, contact the developer through the support link provided in the store listing.</p>
+</body>
+</html>
